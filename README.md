@@ -88,28 +88,6 @@ test as easily as from the UI.
 import models
 scores, note = models.analyze_sentiment("The battery lasts three days.")
 ```
-
-## Deploy free to Hugging Face Spaces
-
-The app runs as-is on a free CPU Space (2 vCPU / 16 GB). The YAML block at the
-top of this README is the Space config — Spaces reads it and ignores it when
-rendering.
-
-1. Create a Space at <https://huggingface.co/new-space> — SDK **Gradio**,
-   hardware **CPU basic (free)**.
-2. Push the four files:
-
-   ```bash
-   git init && git add app.py models.py requirements.txt README.md
-   git commit -m "ModelBench"
-   git remote add origin https://huggingface.co/spaces/<your-username>/modelbench
-   git push origin main
-   ```
-
-3. The Space builds and starts on its own. First use of each tab downloads that
-   model into the Space's cache; subsequent visitors hit the warm cache.
-
-Free Spaces sleep after inactivity and reload on the next visit, so the first
 request after a nap is slow — worth mentioning if you demo it live.
 
 Once it's up, the Space URL is the link to put on your resume.
