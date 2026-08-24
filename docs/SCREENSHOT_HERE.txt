@@ -1,0 +1,1 @@
+Save the app screenshot here as screenshot.png (README links to docs/screenshot.png).

@@ -1,0 +1,11 @@
+# ModelBench dependencies.
+#
+# CPU-only PyTorch is enough for every model in this app. On Linux the default
+# PyPI torch wheel already ships a CPU build; on Windows it pulls a CUDA-capable
+# build that still runs fine on CPU. To force the smaller CPU wheel:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+
+gradio>=5.0,<6.0
+transformers>=4.44,<5.0
+torch>=2.2
+huggingface-hub>=0.24
